@@ -5,8 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node index.js ",
-    "build": "node index.js"
+    "start": "node init && node dist/server.js",
+    "dev": "node init && node index.js ",
+    "build": "node init && node index.js"
   },
   "author": "",
   "license": "ISC",
